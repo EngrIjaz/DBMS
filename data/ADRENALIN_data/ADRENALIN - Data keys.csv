@@ -1,0 +1,74 @@
+Meter-type,Description,Unit,Abbrevation
+E,Total voltage,V,V
+E,Voltage on phase 1,V,V1
+E,Voltage on phase 2,V,V2
+E,Voltage on phase 3,V,V3
+E,Voltage phase-to-phase phases 1 to 2,V,V12 / V21
+E,Voltage phase-to-phase phases 2 to 3,V,V23 / V32
+E,Voltage phase-to-phase phases 3 to 1,V,V31 / V13
+E,Total current,A,I
+E,Current on phase 1,A,I1
+E,Current on phase 2,A,I2
+E,Current on phase 3,A,I3
+E,Total active power,kW,P
+E,Active power on phase 1,kW,P1
+E,Active power on phase 2,kW,P2
+E,Active power on phase 3,kW,P3
+E,Active power export,kW,eP
+E,Consumed active energy,kWh,Pt
+E,Active energy export,kWh,ePt
+E,Integrated (time = sample lenght) Total active power,W,Pd
+E,Total reactive power,kVAR,Q
+E,Reactive power on phase 1,kVAR,Q1
+E,Reactive power on phase 2,kVAR,Q2
+E,Reactive power on phase 3,kVAR,Q3
+E,Reactive power export,kVAR,eQ
+E,Consumed reactive energy,kVARh,Qt
+E,Reactive energy export,kVAR,eQt
+E,Integrated (time = sample lenght) Total reactive power,VA,Qd
+E,Total capacitive power,kVARC,Qc
+E,Capacitive power on phase 1,kVARC,Qc1
+E,Capacitive power on phase 2,kVARC,Qc2
+E,Capacitive power on phase 3,kVARC,Qc3
+E,Consumed capacitive energy,kVARhC,Qtc
+E,Total inductive Power,kVARL,Qn
+E, Inductive power on phase 1,kVARL,Qn1
+E, Inductive power on phase 2,kVARL,Qn2
+E, Inductive power on phase 3,kVARL,Qn3
+E,Consumed inductive energy,kVARhL,Qtn
+E,Total apparent power,kVA,S
+E,Apparent power on phase 1 with 3 wattmeters,kVA,S1
+E,Apparent power on phase 2 with 3 wattmeters,kVA,S2
+E,Apparent power on phase 3 with 3 wattmeters,kVA,S3
+E,Consumed apparent energy,kVAh,St
+E,System frequency,Hz,f
+E,Power factor,[0-1],PF
+E,Power factor on phase 1,[0-1],PF1
+E,Power factor on phase 2,[0-1],PF2
+E,Power factor on phase 3,[0-1],PF3
+E,Phase angle,deg,Ph
+E,Phase angle on phase 1,deg,Ph1
+E,Phase angle on phase 2,deg,Ph2
+E,Phase angle on phase 3,deg,Ph3
+E,Max imported power (Max Demand),W,mP
+E,Max apparent power (Max Demand),VA,mQ
+E,Max/average current (Max Demand),A,mI
+E,Total active power,kW,P
+E,Consumed active energy,kWh,Pt
+"DH, DC, H, C",Accumulated energy,kWh,aP
+"DH, DC, H, C",Accumulated volume,m^3,aV
+"DH, DC, H, C",Instantaneous power,kW,iP
+"DH, DC, H, C",Instantaneous energy,kWh,iQ
+"DH, DC, H, C",Inlet temperature,deg C,iTi
+"DH, DC, H, C",Outlet temperature,deg C,iTo
+"DH, DC, H, C",Temperature difference,deg C,iT-delta
+"DH, DC, H, C",Max imported power (Max Demand),W,mP
+G,Accumulated energy,kWh,aP
+G,Accumulated volume,m^3,aV
+G,Instantaneous energy,kWh,iQ
+W,Air temperature @ 2 m,deg C,T
+W,Relative humidity @ 2 m,%,Rh
+W,Wind speed @ 10 m,km/h,Ws
+W,Wind direction @ 10 m,deg,Wd
+W,Direct solar radiation,W/m^2,Rd
+W,Diffuse solar radiation ,W/m^2,Rr

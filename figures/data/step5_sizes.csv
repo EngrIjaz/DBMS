@@ -1,0 +1,6 @@
+config,table_mb,index_mb
+A0 no index,131.6,0.0
+"A1 B-tree (series_id, ts)",131.6,79.6
+A2 + B-tree (ts),131.6,101.23
+"A3 B-tree (series_id, ts) + BRIN (ts)",131.6,79.66
+P1 partitioned by month + PK,131.8,81.25

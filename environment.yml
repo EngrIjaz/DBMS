@@ -1,0 +1,11 @@
+name: tsdb
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - sqlalchemy>=2.0
+  - psycopg2
+  - matplotlib
+  - jupyter
+  - ipykernel

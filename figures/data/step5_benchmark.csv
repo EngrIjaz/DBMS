@@ -1,0 +1,26 @@
+config,query,median_ms,min_ms,planning_ms,scans,relations_scanned,subplans_removed
+A0 no index,Q1 one value,199.41,195.663,0.086,Seq Scan,1,0
+A0 no index,"Q2 one series, 1 day",213.314,212.895,0.137,Seq Scan,1,0
+A0 no index,"Q3 one series, 1 month",185.76,176.158,0.132,Seq Scan,1,0
+A0 no index,"Q4 all series, 1 hour",173.095,169.277,0.134,Seq Scan,1,0
+A0 no index,Q5 monthly averages,807.073,784.08,0.157,Seq Scan,1,0
+"A1 B-tree (series_id, ts)",Q1 one value,0.017,0.015,0.043,Index Scan,1,0
+"A1 B-tree (series_id, ts)","Q2 one series, 1 day",0.162,0.161,0.066,"Bitmap Heap Scan, Bitmap Index Scan",1,0
+"A1 B-tree (series_id, ts)","Q3 one series, 1 month",4.183,4.108,0.131,"Bitmap Heap Scan, Bitmap Index Scan",1,0
+"A1 B-tree (series_id, ts)","Q4 all series, 1 hour",0.249,0.224,0.081,"Bitmap Heap Scan, Bitmap Index Scan",1,0
+"A1 B-tree (series_id, ts)",Q5 monthly averages,774.27,761.564,0.15,Seq Scan,1,0
+A2 + B-tree (ts),Q1 one value,0.019,0.018,0.054,Index Scan,1,0
+A2 + B-tree (ts),"Q2 one series, 1 day",0.87,0.857,0.078,Index Scan,1,0
+A2 + B-tree (ts),"Q3 one series, 1 month",25.322,25.27,0.167,Index Scan,1,0
+A2 + B-tree (ts),"Q4 all series, 1 hour",0.132,0.124,0.121,Index Scan,1,0
+A2 + B-tree (ts),Q5 monthly averages,805.843,797.437,0.143,Seq Scan,1,0
+"A3 B-tree (series_id, ts) + BRIN (ts)",Q1 one value,0.019,0.018,0.055,Index Scan,1,0
+"A3 B-tree (series_id, ts) + BRIN (ts)","Q2 one series, 1 day",0.203,0.184,0.103,"Bitmap Heap Scan, Bitmap Index Scan",1,0
+"A3 B-tree (series_id, ts) + BRIN (ts)","Q3 one series, 1 month",4.577,4.516,0.163,"Bitmap Heap Scan, Bitmap Index Scan",1,0
+"A3 B-tree (series_id, ts) + BRIN (ts)","Q4 all series, 1 hour",0.251,0.237,0.137,Index Scan,1,0
+"A3 B-tree (series_id, ts) + BRIN (ts)",Q5 monthly averages,840.326,798.796,0.144,Seq Scan,1,0
+P1 partitioned by month + PK,Q1 one value,0.028,0.027,0.11,Index Scan,1,0
+P1 partitioned by month + PK,"Q2 one series, 1 day",0.183,0.165,0.094,"Bitmap Heap Scan, Bitmap Index Scan",1,0
+P1 partitioned by month + PK,"Q3 one series, 1 month",4.181,3.972,0.214,"Bitmap Heap Scan, Bitmap Index Scan",1,0
+P1 partitioned by month + PK,"Q4 all series, 1 hour",0.167,0.163,0.099,"Bitmap Heap Scan, Bitmap Index Scan",1,0
+P1 partitioned by month + PK,Q5 monthly averages,947.816,916.608,0.663,Seq Scan,24,0
