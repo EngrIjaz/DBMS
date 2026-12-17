@@ -3,9 +3,11 @@ channels:
   - conda-forge
 dependencies:
   - python=3.11
+  - numpy
   - pandas
   - sqlalchemy>=2.0
   - psycopg2
   - matplotlib
   - jupyter
+  - jupyterlab
   - ipykernel

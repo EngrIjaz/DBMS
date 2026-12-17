@@ -1,0 +1,25 @@
+.venv/
+Extra/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+.env.*
+.pgpass
+pgpass.conf
+*.pem
+*.key
+backups/
+*.dump
+*.backup
+~$*
+.Rhistory
+.RData
+.Rproj.user/
+db_utils.py
+ts_access.py
+make_charts_05.R
+figures/data/step7_*.csv
+Report/* *.docx
+Report/DBMS_Project_Report_Final_Submission_RU.docx
+.gitignore.txt
