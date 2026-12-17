@@ -23,3 +23,9 @@ figures/data/step7_*.csv
 Report/* *.docx
 Report/DBMS_Project_Report_Final_Submission_RU.docx
 .gitignore.txt
+
+# Local diagnostics and upstream analysis
+/04d_diagnose.ipynb
+/data/ADRENALIN_data/data_quality_assessment.ipynb
+/crash_log.txt
+/step_log.txt

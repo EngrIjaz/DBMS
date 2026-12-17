@@ -48,7 +48,7 @@ The check validates the UTC timeline, compares forecast targets with the hourly 
 | [6](06_dbms_features.ipynb) | Views, transactions, access control, backup and test restore |
 | [7](07_python_r_access.ipynb) | Python and R access, forecast import and error analysis |
 
-The notebooks write the SQL files and helper scripts as they run. The [diagnostic notebook](04d_diagnose.ipynb) is optional. The forecast CSV contains predictions from a companion analysis. This project imports and scores them.
+The notebooks write the SQL files and helper scripts as they run. The forecast CSV contains predictions from a companion analysis. This project imports and scores them.
 
 ## Database design
 
